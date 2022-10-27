@@ -11,3 +11,5 @@ Passed audits:
 ![image](https://user-images.githubusercontent.com/101579892/198333333-37e85669-a89a-4728-ac13-239290d3d928.png)
 
 ![image](https://user-images.githubusercontent.com/101579892/198333811-9f17fa5a-3d8c-4a53-b162-6ea7b74ea852.png)
+
+Uit mijn lighthouse test zijn geen problemen naar voren gekomen dus ga ik nu verder met het doen van handmatige tests.
