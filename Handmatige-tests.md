@@ -37,6 +37,6 @@ Deze heb ik nog niet dus kan ik nog niet checken.
 
 **Selection colors:**
 
-De selection colors zijn niet helemaal goed door de test gekomen. Dus ik zou die aan moeten passen naar een andere kleur.
+De selection colors zijn niet helemaal goed door de test gekomen, de contrast verhouding is hier 3,6:1. Dus ik zou die aan moeten passen naar een andere kleur. 
 
 ![image](https://user-images.githubusercontent.com/101579892/198558476-18b744a6-b575-4372-8e13-a1b70c3e54a9.png)
