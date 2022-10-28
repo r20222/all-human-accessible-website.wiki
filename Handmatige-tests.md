@@ -35,6 +35,10 @@ Deze is goed gevonden, alleen bij het logo icoon is de contrast soms niet helema
 
 Deze heb ik nog niet dus kan ik nog niet checken.
 
+**Overlappende text met images of videos:**
+
+Dit heb ik niet staan op mijn website.
+
 **Selection colors:**
 
 De selection colors zijn niet helemaal goed door de test gekomen, de contrast verhouding is hier 3,6:1. Dus ik zou die aan moeten passen naar een andere kleur. 
