@@ -17,7 +17,7 @@ Voor deze tests heb ik het programma color contrast analyser gebruikt.
 
 (nog even controleren welke grote en normale teksten zijn.)
 ![image](https://user-images.githubusercontent.com/101579892/198563443-cec02d2e-4fc3-4293-bc68-95f15ca47948.png)
-
+[W3](https://www.w3.org/WAI/WCAG21/quickref/?versions=2.1&showtechniques=141)
 
 **Contrast normal-size text:**
 
