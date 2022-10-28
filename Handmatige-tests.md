@@ -15,6 +15,10 @@ Ik ben door mijn website gegaan met de screenreader en vond het onhandig dat de 
 
 Voor deze tests heb ik het programma color contrast analyser gebruikt. 
 
+(nog even controleren welke grote en normale teksten zijn.)
+![image](https://user-images.githubusercontent.com/101579892/198563443-cec02d2e-4fc3-4293-bc68-95f15ca47948.png)
+
+
 **Contrast normal-size text:**
 
 De kleinere normale zwarte tekst met witte achtergrond krijgt een onvoldoende, de contrast ratio moet 4,5:1 zijn maar is hier 2,1:1.
