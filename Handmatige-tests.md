@@ -82,8 +82,6 @@ Hier is de kleine tekst in blauwe blok 80% van 6,4px, dus 5,12px, dus extreem kl
 ***
 
 
-Het volgende(normal size en grote tekst) moet ik opnieuw controleren en juist indelen:
-
 **Contrast normal-size text:**
 
 De kleinere normale zwarte tekst met witte achtergrond krijgt een onvoldoende, de contrast ratio moet 4,5:1 zijn maar is hier 2,1:1.
