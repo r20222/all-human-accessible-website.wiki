@@ -13,11 +13,12 @@ Het uitklap menu is misschien te maken met select?
 
 ## Screenreader test
 
-Ik ben door mijn website gegaan met de screenreader en vond het onhandig dat de plaatjes onderaan in de blauwe vakjes hardop werden genoemd. Ik denk dat dit onnodig is en verwarrend kan zijn. Ik denk dat ik dit kan oplossen door de alt="" leeg te laten. Ook noemde de screenreader bij de grote desktop versie het kopje menu voor terwijl die alleen zichtbaar/hoorbaar moet zijn in mobiel mode.
+Ik ben door mijn website gegaan met de screenreader en vond het onhandig dat de plaatjes onderaan in de blauwe vakjes hardop werden genoemd. Ik denk dat dit onnodig is en verwarrend kan zijn. Ik denk dat ik dit kan oplossen door de alt="" leeg te laten. Ook noemde de screenreader bij de grote desktop versie het kopje menu voor terwijl die alleen zichtbaar/hoorbaar moet zijn in mobiel mode. Ook word door de screenreader de notificatie van de dag niet voorgelezen, ik denk dat dit komt omdat het geen link is, maar dit moet wel voorgelezen worden omdat dit heel belangrijk is, net zoals het welkomsbericht.
 Dit moet ik aanpassen:
 
 * alt leeg laten bij de plaatjes in de blauwe blokken.
 * in de desktop versie van nav moet 'menu' niet hoorbaar zijn, en in mobiel versie moet alleen 'menu' hoorbaar zijn.
+* screenreader moet het welkomstbericht en de notificatie voorlezen, ook al zijn deze niet klikbaar.
 
 ## Interactive elements
 
