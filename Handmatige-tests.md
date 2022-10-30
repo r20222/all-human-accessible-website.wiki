@@ -35,13 +35,48 @@ Voor deze tests heb ik het programma color contrast analyser gebruikt.
 
 1em = 16px
 
-H elementen zijn altijd bold, dus dit is een grote size tekst.
+H elementen zijn altijd bold.
 
 h1 = 32px
 
 h2 = 24px
 
+18pt = 24px
 
+14pt = 18,5px
+
+Dit betekent dat h1 en h2 op zn minst 18pt zijn, dus grote teksten. 
+
+Wat ik voor waarden heb ingesteld:
+
+_**Mijn grote teksten:**_
+
+h2(grotere tekst in notificatie), span(datum), de kleinere tekst in de gele notificatie, de grotere woorden in de blauwe blokken, het menu op mobiel mode, op mobiel mode de grotere tekst in blauwe blok.
+
+_**Mijn kleine teksten:**_
+
+de kleinere tekst in de blauwe vakken, kleine tekst in blauwe blok op mobiel mode.
+
+
+***
+
+Ik heb h2 een waarde gegeven van 1,7em, dit is 27,2px. dus alsnog grote tekst.
+
+span(datum) heb ik een font-size gegeven van 25px, is ook grote tekst.
+
+De kleinere tekst in de gele notificatie is 1,5em, dus 24 px, is dus ook een grote tekst.
+
+de kleinere tekst in de blauwe vakken is 0,4em dus 6,4 px, dus is hele kleine tekst.
+
+De grotere woorden in de blauwe blokken zijn 2em, dus 32px. dus dit is grote tekst.
+
+het menu op mobiel mode is 1,5em, 24px dus grote tekst.
+
+op mobiel mode is de grotere tekst in blauwe blok 80% van 2em(32px) dus 25,6, alsnog grote tekst.
+
+Hier is de kleine tekst in blauwe blok 80% van 6,4px, dus 5,12px, dus extreem klein.
+
+Het volgende(normal size en grote tekst) moet ik opnieuw controleren en juist indelen:
 **Contrast normal-size text:**
 
 De kleinere normale zwarte tekst met witte achtergrond krijgt een onvoldoende, de contrast ratio moet 4,5:1 zijn maar is hier 2,1:1.
