@@ -150,4 +150,4 @@ Contrastverhouding: 3,5:1
 
 Dit moet ik aanpassen:
 
-* De selction kleur aanpassen zodat tekst duidelijker leesbaar wordt.
+* De selection kleur aanpassen zodat tekst duidelijker leesbaar wordt.
