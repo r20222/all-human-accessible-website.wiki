@@ -2,10 +2,18 @@
 
 Tijdens het tabben door mijn website was niet altijd duidelijk welk item er geselecteerd was. Dit moet duidelijker.
 Ook werkt het menu nog niet, maar dat moet ik sowieso nog maken.
+Dit moet ik aanpassen/maken:
+
+* duidelijker welk item met tab geselecteerd is.
+* Een uitklap menu maken die werkt.
+
 
 ## Screenreader test
 
 Ik ben door mijn website gegaan met de screenreader en vond het onhandig dat de plaatjes onderaan in de blauwe vakjes hardop werden genoemd. Ik denk dat dit onnodig is en verwarrend kan zijn. Ik denk dat ik dit kan oplossen door de alt="" leeg te laten.
+Dit oet ik aanpassen:
+
+* alt leeg laten bij de plaatjes in de blauwe blokken.
 
 ## Interactive elements
 
@@ -139,3 +147,7 @@ Contrastverhouding: 3,5:1
     Niet geslaagd voor grote en normale tekst
 1.4.11 Contrast van niet-tekstuele content (AA)
     Geslaagd voor onderdelen van de gebruikersinterface en grafische objecten.
+
+Dit moet ik aanpassen:
+
+* De selction kleur aanpassen zodat tekst duidelijker leesbaar wordt.
