@@ -1,12 +1,31 @@
 ## Analyseren
 
-Bij het analyseren van deze opdracht zag ik dat we de development lifecycle moesten gebruiken bij het accesible maken van de website die we hebben gemaakt voor the-client. Ik maak deze website voor Vini-Mini en heb de user-story #11 gekozen: Als ouder wil ik bij het openen van Mijn Vini Mini persoonlijk advies behorende bij de betreffende dag kunnen lezen, zodat de kans op een allergische reactie bij mijn kind kleiner wordt. Om verder te gaan met ontwerpen en bouwen wil ik eerst weten wat er verbeterd moet gaan worden aan de website die ik nu heb gemaakt, daarvoor ga ik een aantal tests uitvoeren. Ik begin met het doen van een lighthouse test, en heb daarna een aantal handmatige tests uitgevoerd. Mijn bevindingen hiervan kan je hier vinden:
+Bij het analyseren van deze opdracht zag ik dat we de development lifecycle moesten gebruiken bij het accessible maken van de website die we hebben gemaakt voor the-client. Ik maak deze website voor Vini-Mini en heb de user-story #11 gekozen: Als ouder wil ik bij het openen van Mijn Vini Mini persoonlijk advies behorende bij de betreffende dag kunnen lezen, zodat de kans op een allergische reactie bij mijn kind kleiner wordt. 
+
+Om verder te gaan met ontwerpen en bouwen wil ik eerst weten wat er verbeterd moet gaan worden aan de website die ik nu heb gemaakt, daarvoor ga ik een aantal tests uitvoeren. Ik begin met het doen van een lighthouse test, en heb daarna een aantal handmatige tests uitgevoerd. Mijn bevindingen hiervan kan je hier vinden:
 
 [Lighthouse Test](https://github.com/r20222/all-human-accessible-website/wiki/Lighthouse-test)
 
 [Handmatige tests](https://github.com/r20222/all-human-accessible-website/wiki/Handmatige-tests)
 
+In het kort samengevat zijn de volgende punten die ik wil verbeteren/aanpassen:
 
+* duidelijker welk item met tab geselecteerd is.
+* Een uitklap menu maken die werkt.
+* alt leeg laten bij de plaatjes in de blauwe blokken.
+* in de desktop versie van nav moet 'menu' niet hoorbaar zijn, en in mobiel versie moet alleen 'menu' hoorbaar zijn.
+* Misschien is het leuk om bij het hoveren van de blauwe blokken een iets andere kleur geven zodat het nog duidelijker is dat het klikbaar is.
+* Misschien is het handig om 'klik hier' op de blauwe blokken te schrijven, zodat het duidelijker klikbaar is ook als je niet hovert.
+* Misschien de items in de blauwe blokken underlinen.
+* voeg main toe
+* voeg footer toe
+* eventueel de div woorden in list items veranderen om het netter te maken (let op padding is dan 0).
+* De kleinere p tekst in de heading moet iets groter/duidelijker, evt kleuraanpassing om voldoende te krijgen(donkerzwart ofzo?).
+* De kleinere p letters in de blauwe vakken moeten groter/duidelijker(ook in mobiel versie), evt kleuraanpassing om voldoende te krijgen(donkerzwart ofzo?).
+* De tekst van de navigatie bovenin moet ook groter of duidelijker.
+* De kleinere letter met de gele achtergrond moet duidelijker/groter.
+* Op mobiel mode moet de grote tekst in de blauwe blokken duidelijker/groter.
+* De selection kleur aanpassen zodat tekst duidelijker leesbaar wordt.
 
 ## Ontwerpen
 
