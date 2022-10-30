@@ -32,6 +32,26 @@ In het kort samengevat zijn de volgende punten die ik wil verbeteren/aanpassen:
 
 ## Bouwen
 
+* Duidelijker maken welk item met tab geselecteerd is.
+
+Bij dit punt heb ik veel geleerd over focus. Je kan bijvoorbeeld een duidelijkere kleur geven rond het geselecteerde item met de volgende code:
+
+```CSS
+nav > ul > li:focus-within {
+    border: 6px solid #182A42;
+}
+```
+
+Ook kan je een gefocussed item van kleur laten veranderen, en het ook iets groter laten worden door het margin te geven zoals in het codevoorbeeld hieronder:
+
+```CSS
+.woorden > div > a:focus {
+    background-color: #B2DECD;
+    margin:20px;
+}
+```
+
+
 ## Integreren
 
 ## Testen
