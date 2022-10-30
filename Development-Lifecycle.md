@@ -10,7 +10,7 @@ Om verder te gaan met ontwerpen en bouwen wil ik eerst weten wat er verbeterd mo
 
 In het kort samengevat zijn de volgende punten die ik wil verbeteren/aanpassen:
 
-* duidelijker welk item met tab geselecteerd is. (gedaan)
+* duidelijker welk item met tab geselecteerd is. (gedaan/ moet nog wel mooi gemaakt worden op mobiel mode)
 * Een uitklap menu maken die werkt.
 * alt leeg laten bij de plaatjes in de blauwe blokken. (gedaan)
 * in de desktop versie van nav moet 'menu' niet hoorbaar zijn, en in mobiel versie moet alleen 'menu' hoorbaar zijn.
