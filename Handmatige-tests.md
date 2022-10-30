@@ -7,6 +7,9 @@ Dit moet ik aanpassen/maken:
 * duidelijker welk item met tab geselecteerd is.
 * Een uitklap menu maken die werkt.
 
+Het uitklap menu is misschien te maken met select?
+![image](https://user-images.githubusercontent.com/101579892/198885039-eaebdbf6-263f-47b3-ad0e-30f9da1f7f6c.png)
+
 
 ## Screenreader test
 
