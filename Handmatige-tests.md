@@ -41,6 +41,8 @@ h1 = 32px
 
 h2 = 24px
 
+p = 16px
+
 18pt = 24px
 
 14pt = 18,5px
@@ -76,7 +78,12 @@ op mobiel mode is de grotere tekst in blauwe blok 80% van 2em(32px) dus 25,6, al
 
 Hier is de kleine tekst in blauwe blok 80% van 6,4px, dus 5,12px, dus extreem klein.
 
+
+***
+
+
 Het volgende(normal size en grote tekst) moet ik opnieuw controleren en juist indelen:
+
 **Contrast normal-size text:**
 
 De kleinere normale zwarte tekst met witte achtergrond krijgt een onvoldoende, de contrast ratio moet 4,5:1 zijn maar is hier 2,1:1.
