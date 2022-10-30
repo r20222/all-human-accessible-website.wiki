@@ -33,6 +33,10 @@ Voor deze tests heb ik het programma color contrast analyser gebruikt.
 ![image](https://user-images.githubusercontent.com/101579892/198874384-00341f92-6e9e-4bf0-bdcc-12ef56a54e0a.png)
 [W3](https://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-contrast.html)
 
+1em = 16px
+h1 = 32px
+h2 = 24px
+
 **Contrast normal-size text:**
 
 De kleinere normale zwarte tekst met witte achtergrond krijgt een onvoldoende, de contrast ratio moet 4,5:1 zijn maar is hier 2,1:1.
