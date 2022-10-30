@@ -10,10 +10,11 @@ Dit moet ik aanpassen/maken:
 
 ## Screenreader test
 
-Ik ben door mijn website gegaan met de screenreader en vond het onhandig dat de plaatjes onderaan in de blauwe vakjes hardop werden genoemd. Ik denk dat dit onnodig is en verwarrend kan zijn. Ik denk dat ik dit kan oplossen door de alt="" leeg te laten.
+Ik ben door mijn website gegaan met de screenreader en vond het onhandig dat de plaatjes onderaan in de blauwe vakjes hardop werden genoemd. Ik denk dat dit onnodig is en verwarrend kan zijn. Ik denk dat ik dit kan oplossen door de alt="" leeg te laten. Ook noemde de screenreader bij de grote desktop versie het kopje menu voor terwijl die alleen zichtbaar/hoorbaar moet zijn in mobiel mode.
 Dit moet ik aanpassen:
 
 * alt leeg laten bij de plaatjes in de blauwe blokken.
+* in de desktop versie van nav moet 'menu' niet hoorbaar zijn, en in mobiel versie moet alleen 'menu' hoorbaar zijn.
 
 ## Interactive elements
 
