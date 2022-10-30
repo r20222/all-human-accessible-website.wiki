@@ -9,7 +9,21 @@ Ik ben door mijn website gegaan met de screenreader en vond het onhandig dat de 
 
 ## Interactive elements
 
+Het is belangrijk dat klikbare items makkelijk te onderscheiden zijn niet klikbare items. Op mijn Vini-Mini website zou dit nog wel beter kunnen. Je kan op dit moment de klikbare items herkennen door over de items te hoveren, als het klikbaar is veranderd de cursor in een handje. Verder kan je ook wel zien dat het menu uitklapbaar is (dat moet ik nog maken) door de v'tjes. 
+
+* Misschien is het leuk om bij het hoveren van de blauwe blokken een iets andere kleur geven zodat het nog duidelijker is dat het klikbaar is.
+
+* Misschien is het handig om 'klik hier' op de blauwe blokken te schrijven, zodat het duidelijker klikbaar is ook als je niet hovert.
+
+* Misschien de items in de blauwe blokken underlinen.
+
 ## Headings and landmarks
+
+Het is belangrijk om goed gebruik te maken van headings en landmarks omdat dit structuur geeft aan je website waardoor bijvoorbeeld screenreaders makkelijk door je website kunnen navigeren van bijv. de nav naar de main enz. Op mijn website heb ik hier gebruik van gemaakt, ik heb een nav, header en gebruik h1 en h2 elementen. Dit moet ik nog toevoegen: 
+
+* main
+* footer
+* eventueel de div woorden in list items veranderen om het netter te maken (let op padding is dan 0).
 
 ## Color contrast
 
