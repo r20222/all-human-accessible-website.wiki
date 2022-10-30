@@ -12,9 +12,7 @@ Ik ben door mijn website gegaan met de screenreader en vond het onhandig dat de 
 Het is belangrijk dat klikbare items makkelijk te onderscheiden zijn niet klikbare items. Op mijn Vini-Mini website zou dit nog wel beter kunnen. Je kan op dit moment de klikbare items herkennen door over de items te hoveren, als het klikbaar is veranderd de cursor in een handje. Verder kan je ook wel zien dat het menu uitklapbaar is (dat moet ik nog maken) door de v'tjes. 
 
 * Misschien is het leuk om bij het hoveren van de blauwe blokken een iets andere kleur geven zodat het nog duidelijker is dat het klikbaar is.
-
 * Misschien is het handig om 'klik hier' op de blauwe blokken te schrijven, zodat het duidelijker klikbaar is ook als je niet hovert.
-
 * Misschien de items in de blauwe blokken underlinen.
 
 ## Headings and landmarks
@@ -47,7 +45,17 @@ De zwarte grote tekst op de gele achtergrond bij de notificatie krijgt ook een A
 
 **contrast iconen:**
 
-Deze is goed gevonden, alleen bij het logo icoon is de contrast soms niet helemaal goed.
+Deze is goed gevonden, alleen bij het logo icoon is de contrast niet goed. Het blauwachtige Mini heeft te weinig contrast. Dit is mijn resultaat:
+
+Voorgrond: #7BB2AC
+Achtergrond: #FFFFFF
+Contrastverhouding: 2,4:1
+1.4.3 Contrast (Minimum) (AA)
+    Niet geslaagd voor grote en normale tekst.
+1.4.6 Contrast (Versterkt) (AAA)
+    Niet geslaagd voor grote en normale tekst
+1.4.11 Contrast van niet-tekstuele content (AA)
+    Niet geslaagd voor onderdelen van de gebruikersinterface en grafische objecten.
 
 **Input elements:**
 
