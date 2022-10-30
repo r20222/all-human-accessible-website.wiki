@@ -12,13 +12,13 @@ In het kort samengevat zijn de volgende punten die ik wil verbeteren/aanpassen:
 
 * duidelijker welk item met tab geselecteerd is.
 * Een uitklap menu maken die werkt.
-* alt leeg laten bij de plaatjes in de blauwe blokken.
+* alt leeg laten bij de plaatjes in de blauwe blokken. (gedaan)
 * in de desktop versie van nav moet 'menu' niet hoorbaar zijn, en in mobiel versie moet alleen 'menu' hoorbaar zijn.
 * Misschien is het leuk om bij het hoveren van de blauwe blokken een iets andere kleur geven zodat het nog duidelijker is dat het klikbaar is.
 * Misschien is het handig om 'klik hier' op de blauwe blokken te schrijven, zodat het duidelijker klikbaar is ook als je niet hovert.
 * Misschien de items in de blauwe blokken underlinen.
-* voeg main toe
-* voeg footer toe
+* voeg main toe (gedaan)
+* voeg footer toe (gedaan)
 * eventueel de div woorden in list items veranderen om het netter te maken (let op padding is dan 0).
 * De kleinere p tekst in de heading moet iets groter/duidelijker, evt kleuraanpassing om voldoende te krijgen(donkerzwart ofzo?).
 * De kleinere p letters in de blauwe vakken moeten groter/duidelijker(ook in mobiel versie), evt kleuraanpassing om voldoende te krijgen(donkerzwart ofzo?).
