@@ -10,7 +10,7 @@ Om verder te gaan met ontwerpen en bouwen wil ik eerst weten wat er verbeterd mo
 
 In het kort samengevat zijn de volgende punten die ik wil verbeteren/aanpassen:
 
-* duidelijker welk item met tab geselecteerd is.
+* duidelijker welk item met tab geselecteerd is. (gedaan)
 * Een uitklap menu maken die werkt.
 * alt leeg laten bij de plaatjes in de blauwe blokken. (gedaan)
 * in de desktop versie van nav moet 'menu' niet hoorbaar zijn, en in mobiel versie moet alleen 'menu' hoorbaar zijn.
@@ -50,7 +50,7 @@ Ook kan je een gefocussed item van kleur laten veranderen, en het ook iets grote
     margin:20px;
 }
 ```
-
+Hiermee ben ik voor nu even tevreden, wel zou het mooier zijn als hij iconen of logo's selecteert dat de focus helemaal om het plaatje heengaat. Maar daar kijk ik later nog eens naar.
 
 ## Integreren
 
