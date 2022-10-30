@@ -15,7 +15,7 @@ In het kort samengevat zijn de volgende punten die ik wil verbeteren/aanpassen:
 * alt leeg laten bij de plaatjes in de blauwe blokken. (gedaan)
 * in de desktop versie van nav moet 'menu' niet hoorbaar zijn, en in mobiel versie moet alleen 'menu' hoorbaar zijn.
 * screenreader moet het welkomstbericht en de notificatie voorlezen, ook al zijn deze niet klikbaar.
-* Misschien is het leuk om bij het hoveren van de blauwe blokken een iets andere kleur geven zodat het nog duidelijker is dat het klikbaar is.
+* Misschien is het leuk om bij het hoveren van de blauwe blokken een iets andere kleur geven zodat het nog duidelijker is dat het klikbaar is. (gedaan)
 * Misschien is het handig om 'klik hier' op de blauwe blokken te schrijven, zodat het duidelijker klikbaar is ook als je niet hovert.
 * Misschien de items in de blauwe blokken underlinen.
 * voeg main toe (gedaan)
@@ -51,6 +51,7 @@ Ook kan je een gefocussed item van kleur laten veranderen, en het ook iets grote
 }
 ```
 Hiermee ben ik voor nu even tevreden, wel zou het mooier zijn als hij iconen of logo's selecteert dat de focus helemaal om het plaatje heengaat. Maar daar kijk ik later nog eens naar.
+
 
 ## Integreren
 
