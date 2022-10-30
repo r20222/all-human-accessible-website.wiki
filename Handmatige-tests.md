@@ -34,8 +34,13 @@ Voor deze tests heb ik het programma color contrast analyser gebruikt.
 [W3](https://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-contrast.html)
 
 1em = 16px
+
+H elementen zijn altijd bold, dus dit is een grote size tekst.
+
 h1 = 32px
+
 h2 = 24px
+
 
 **Contrast normal-size text:**
 
