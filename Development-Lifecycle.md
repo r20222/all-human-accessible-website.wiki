@@ -17,7 +17,7 @@ In het kort samengevat zijn de volgende punten die ik wil verbeteren/aanpassen:
 * screenreader moet het welkomstbericht en de notificatie voorlezen, ook al zijn deze niet klikbaar.
 * Misschien is het leuk om bij het hoveren van de blauwe blokken een iets andere kleur geven zodat het nog duidelijker is dat het klikbaar is. (gedaan)
 * Misschien is het handig om 'klik hier' op de blauwe blokken te schrijven, zodat het duidelijker klikbaar is ook als je niet hovert. (gedaan)
-* Misschien de items in de blauwe blokken underlinen.
+* Misschien de items in de blauwe blokken underlinen. (gedaan)
 * voeg main toe (gedaan)
 * voeg footer toe (gedaan)
 * eventueel de div woorden in list items veranderen om het netter te maken (let op padding is dan 0).
