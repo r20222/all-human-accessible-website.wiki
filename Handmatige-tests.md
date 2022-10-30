@@ -57,7 +57,7 @@ h2(grotere tekst in notificatie), span(datum), de kleinere tekst in de gele noti
 
 _**Mijn kleine teksten:**_
 
-de kleinere tekst in de blauwe vakken, kleine tekst in blauwe blok op mobiel mode.
+de kleinere tekst in de blauwe vakken, kleine tekst in blauwe blok op mobiel mode, de kleinere p tekst onder de h1, en de navigatie items.
 
 
 ***
@@ -87,18 +87,21 @@ Het volgende(normal size en grote tekst) moet ik opnieuw controleren en juist in
 **Contrast normal-size text:**
 
 De kleinere normale zwarte tekst met witte achtergrond krijgt een onvoldoende, de contrast ratio moet 4,5:1 zijn maar is hier 2,1:1.
-De kleinere letters op de blauwe vakjes krijgen een dikke onvoldoende en is nergens geslaagd uit de test gekomen. het contrast ratio zou minimaal 4.5:1 moeten zijn maar is in dit geval 2:1. De text van de navigatie bovenin is ok niet voldoende en moet iets duidelijker.
+De kleinere letters op de blauwe vakjes krijgen een dikke onvoldoende en is nergens geslaagd uit de test gekomen. het contrast ratio zou minimaal 4.5:1 moeten zijn maar is in dit geval 2:1. De text van de navigatie bovenin is ook niet voldoende en moet iets duidelijker.
 Dit moet worden aangepast:
 
 * De kleinere p tekst in de heading moet iets groter/duidelijker, evt kleuraanpassing om voldoende te krijgen(donkerzwart ofzo?).
-* De kleinere p letters in de blauwe vakken moeten groter/duidelijker, evt kleuraanpassing om voldoende te krijgen(donkerzwart ofzo?).
+* De kleinere p letters in de blauwe vakken moeten groter/duidelijker(ook in mobiel versie), evt kleuraanpassing om voldoende te krijgen(donkerzwart ofzo?).
 * De tekst van de navigatie bovenin moet ook groter of duidelijker.
 
 **Contrast grote tekst:**
 
-De zwarte tekst op de witte achtergrond krijgen een AAA beoordeling.
+De zwarte tekst op de witte achtergrond krijgen een AAA beoordeling. De zwarte grote tekst op de gele achtergrond bij de notificatie krijgt ook een AAA beoordeling, het contrast ratio is hier 16,8:1 en moet minimaal 3:1 zijn omdat het grote tekst is. De iets kleinere letters op deze gele achtergrond krijgt een onvoldoende, 3,3:1, is opzich goed voor grote tekst, maar kan echt beter en krijgt dus allen 2 A's. Het menu op mobiel mode krijgt een voldoende AAA. De grotere letters op de blauwe vakjes krijgen ook een AAA beoordeling, de contrast ratio moet hier ook 3:1 zijn en is 7,9:1. Op mobiel mode krijgt deze tekst een AA dus dat kan veel beter. De span(datum) komt met AAA uit de test.
+Dit moet worden aangepast:
 
-De zwarte grote tekst op de gele achtergrond bij de notificatie krijgt ook een AAA beoordeling, het contrast ratio is hier 16,8:1 en moet minimaal 3:1 zijn omdat het grote tekst is. De grotere letters op de blauwe vakjes krijgen ook een AAA beoordeling, de contrast ratio moet hier ook 3:1 zijn en is 7,9:1. 
+* De kleinere letter met de gele achtergrond moet duidelijker/groter.
+* Op mobiel mode moet de grote tekst in de blauwe blokken duidelijker/groter.
+
 
 **contrast iconen:**
 
