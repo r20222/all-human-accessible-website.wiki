@@ -21,7 +21,7 @@ In het kort samengevat zijn de volgende punten die ik wil verbeteren/aanpassen:
 * voeg main toe (gedaan)
 * voeg footer toe (gedaan)
 * eventueel de div woorden in list items veranderen om het netter te maken (let op padding is dan 0).
-* De kleinere p tekst in de heading moet iets groter/duidelijker, evt kleuraanpassing om voldoende te krijgen(donkerzwart ofzo?).
+* De kleinere p tekst in de header moet iets groter/duidelijker, evt kleuraanpassing om voldoende te krijgen(donkerzwart ofzo?). (gedaan, gewoon groter gemaakt)
 * De kleinere p letters in de blauwe vakken moeten groter/duidelijker(ook in mobiel versie), evt kleuraanpassing om voldoende te krijgen(donkerzwart ofzo?).
 * De tekst van de navigatie bovenin moet ook groter of duidelijker.
 * De kleinere letter met de gele achtergrond moet duidelijker/groter.
