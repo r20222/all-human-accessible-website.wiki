@@ -59,4 +59,6 @@ Door het groter en duidelijker maken van mijn teksten werden de blauwe blokken h
 
 ## Integreren
 
+Ik heb mijn code steeds gepushed en staat online op: [R20222 Vini Mini](https://r20222.github.io/all-human-accessible-website/)
+
 ## Testen
