@@ -13,7 +13,7 @@ In het kort samengevat zijn de volgende punten die ik wil verbeteren/aanpassen:
 * duidelijker welk item met tab geselecteerd is. (gedaan/ moet nog wel mooi gemaakt worden op mobiel mode)
 * Een uitklap menu maken die werkt.
 * alt leeg laten bij de plaatjes in de blauwe blokken. (gedaan)
-* in de desktop versie van nav moet 'menu' niet hoorbaar zijn, en in mobiel versie moet alleen 'menu' hoorbaar zijn.
+* in de desktop versie van nav moet 'menu' niet hoorbaar zijn, en in mobiel versie moet alleen 'menu' hoorbaar zijn. (dit lijkt vanzelf te zijn opgelost, hij zegt het nu niet meer)
 * screenreader moet het welkomstbericht en de notificatie voorlezen, ook al zijn deze niet klikbaar.
 * Misschien is het leuk om bij het hoveren van de blauwe blokken een iets andere kleur geven zodat het nog duidelijker is dat het klikbaar is. (gedaan)
 * Misschien is het handig om 'klik hier' op de blauwe blokken te schrijven, zodat het duidelijker klikbaar is ook als je niet hovert. (gedaan)
