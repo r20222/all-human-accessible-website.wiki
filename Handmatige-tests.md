@@ -158,3 +158,6 @@ Contrastverhouding: 3,5:1
 Dit moet ik aanpassen:
 
 * De selection kleur aanpassen zodat tekst duidelijker leesbaar wordt.
+
+Na het aanpassen van de selection color ziet het er zo uit:
+![image](https://user-images.githubusercontent.com/101579892/199228488-d2c75eb4-1546-4b8e-a589-d0f8966f3fa6.png)
