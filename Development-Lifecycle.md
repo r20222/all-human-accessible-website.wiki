@@ -53,6 +53,10 @@ Ook kan je een gefocussed item van kleur laten veranderen, en het ook iets grote
 Hiermee ben ik voor nu even tevreden, wel zou het mooier zijn als hij iconen of logo's selecteert dat de focus helemaal om het plaatje heengaat. Maar daar kijk ik later nog eens naar.
 
 
+***
+
+Door het groter en duidelijker maken van mijn teksten werden de blauwe blokken heel ongelijk in hoogte en breedte. Dit vond ik lelijk en heb uiteindelijk de oplossing gevonden door de container (in dit geval class="woorden") een heigth en een width mee te geven.
+
 ## Integreren
 
 ## Testen
