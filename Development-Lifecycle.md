@@ -26,7 +26,7 @@ In het kort samengevat zijn de volgende punten die ik wil verbeteren/aanpassen:
 * De tekst van de navigatie bovenin moet ook groter of duidelijker. (gedaan)
 * De kleinere letters met de gele achtergrond moet duidelijker/groter. (gedaan)
 * Op mobiel mode moet de grote tekst in de blauwe blokken duidelijker/groter. (gedaan)
-* De selection kleur aanpassen zodat tekst duidelijker leesbaar wordt.
+* De selection kleur aanpassen zodat tekst duidelijker leesbaar wordt.(gedaan)
 
 ## Ontwerpen
 
