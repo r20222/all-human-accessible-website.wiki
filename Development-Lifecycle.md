@@ -30,6 +30,13 @@ In het kort samengevat zijn de volgende punten die ik wil verbeteren/aanpassen:
 
 ## Ontwerpen
 
+Omdat ik er bij de vorige sprint review niet bij was vanwege mijn hersenschudding, kon ik helaas nog niet gaan ontwerpen met feedback van Vini Mini. Daarom heb ik zelf gekeken wat ik in ieder geval nog wil aanpassen en veranderen. Ik vond de mobiele versie van de website nog niet mooi dus heb 2 snelle schetsen gemaakt:
+
+![IMG_20221103_121733 2504](https://user-images.githubusercontent.com/101579892/199708317-4f68e396-0dfb-4412-9369-35b7ed498d3c.jpg)
+![IMG_20221103_121738 2505](https://user-images.githubusercontent.com/101579892/199708374-7bb724d3-ea83-4d58-a9fb-4d530da4da42.jpg)
+
+Ik vond het idee van mijn 2e schets wel mooi en ben die gaan uitwerken in mijn code.
+
 ## Bouwen
 
 * Duidelijker maken welk item met tab geselecteerd is.
@@ -56,6 +63,27 @@ Hiermee ben ik voor nu even tevreden, wel zou het mooier zijn als hij iconen of 
 ***
 
 Door het groter en duidelijker maken van mijn teksten werden de blauwe blokken heel ongelijk in hoogte en breedte. Dit vond ik lelijk en heb uiteindelijk de oplossing gevonden door de container (in dit geval class="woorden") een heigth en een width mee te geven.
+
+
+***
+
+
+Bij het uitwerken van mijn mobiele telefoon schets ben ik op kleine problemen terecht gekomen, bijvoorbeeld dat er een witte leegruimte was aan de rechterkant, dit heb ik weten te veranderen door de header position:absolute te geven. Verder wilde ik eigenlijk om het blauwe vak een andere kleur blauw, om en om. Maar dit lukte niet zoals ik wilde dus heb ik 3 kleuren blauw gebruikt nu. Ik heb :nth-of-child gebruikt om dit effect te krijgen. bekijk de code hieronder:
+
+```CSS
+ .listitem:nth-child(1) {
+        background-color: #D6F0F1;
+    }
+    .listitem:nth-child(2) {
+        background-color: #72AFA6;
+    }
+    .listitem:nth-child(3) {
+        background-color: #D6F0F1;
+    }
+    .listitem:nth-child(4) {
+        background-color: #72AFA6;
+    }
+```
 
 ## Integreren
 
