@@ -85,6 +85,15 @@ Bij het uitwerken van mijn mobiele telefoon schets ben ik op kleine problemen te
     }
 ```
 
+Ik heb geprobeerd om een duidelijke focus om het logo te krijgen en om de iconen in de nav, dit is helaas nog niet zoals ik wil. Maar heb wel uiteindelijk deze focus van specifiek deze items kunnen aanpassen door ze een class te geven. Ik heb daarna in de css deze code gegeven. helaas gaat de focus niet netjes om het logo heen.
+
+```CSS
+.focuslogo:focus-within {
+    border: 3px solid #182A42;
+    padding:30px;
+    border-radius: 47px;
+}
+```
 ## Integreren
 
 Ik heb mijn code steeds gepushed en staat online op: [R20222 Vini Mini](https://r20222.github.io/all-human-accessible-website/)
