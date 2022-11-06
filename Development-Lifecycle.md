@@ -94,10 +94,24 @@ Ik heb geprobeerd om een duidelijke focus om het logo te krijgen en om de iconen
     border-radius: 47px;
 }
 ```
+
+Later is het wel gelukt om de focus er goed omheen te krijgen met de volgende code:
+
+```CSS
+.focuslogo:focus-within {
+    position:fixed;
+    border: 6px solid #182A42;
+    background-color: #FAC6B8;
+    top:2%;
+    left:43px;
+    padding:55px;
+    border-radius: 0px;
+}
+```
 ## Integreren
 
 Ik heb mijn code steeds gepushed en staat online op: [R20222 Vini Mini](https://r20222.github.io/all-human-accessible-website/)
 
 ## Testen
 
-Ik heb heel veel getest. Door mijn vele mediaqueries heb ik na bijna elke verandering getest of het goed responsive was. Ook heb ik getest of het nog goed leesbaar was op verschillende apparaten. Soms dat was de tekst ergens onder verdwenen dus ging ik het daarna weer aanpassen.
+Ik heb heel veel getest. Door mijn vele mediaqueries heb ik na bijna elke verandering getest of het goed responsive was. Ook heb ik getest of het nog goed leesbaar was op verschillende apparaten. Soms was de tekst ergens onder verdwenen dus ging ik het daarna weer aanpassen.
