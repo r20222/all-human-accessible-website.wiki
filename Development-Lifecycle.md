@@ -108,6 +108,18 @@ Later is het wel gelukt om de focus er goed omheen te krijgen met de volgende co
     border-radius: 0px;
 }
 ```
+
+***
+
+Bij de blauwe blokken had ik steeds 2 lijnen als ik het met tab gefocust had. Dit vond ik erg lelijk en ik dacht dat dit kwam doordat de browser misschien een standaard waarde had om een lijntje om links heen te plaatsen. Ik wilde deze omlijning weghalen. Ik wist niet hoe ik dit kon bereiken, gelukkig heeft een klasgenoot mij kunnen helpen. Ik heb dit uiteindelijk weg kunnen halen met outline. ik heb de volgende code toen gebruikt:
+
+```CSS
+a:focus {
+    outline: none;
+}
+```
+
+
 ## Integreren
 
 Ik heb mijn code steeds gepushed en staat online op: [R20222 Vini Mini](https://r20222.github.io/all-human-accessible-website/)
